@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: n8n-chat-front:latest
+    container_name: n8n-chat-front
+    restart: unless-stopped
+    networks:
+      - web
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.n8n-chat.rule=Host(`chat.your-domain.com`)" # ЗАМЕНИТЕ НА ВАШ ДОМЕН
+      - "traefik.http.routers.n8n-chat.entrypoints=websecure"
+      - "traefik.http.routers.n8n-chat.tls.certresolver=letsencrypt"
+      - "traefik.http.services.n8n-chat.loadbalancer.server.port=80"
+
+networks:
+  web:
+    external: true
