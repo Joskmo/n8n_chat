@@ -35,7 +35,8 @@ export const App = () => {
     createChat({
       webhookUrl: url,
       showWelcomeScreen: true,
-      initialMessages: ['Привет! Я готов к работе. Что вас интересует?'],
+      // initialMessages: ['Привет! Я готов к работе. Что вас интересует?'],
+      initialMessages: [],
       i18n: {
         en: {
           title: 'AI-Агент',

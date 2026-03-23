@@ -14,7 +14,7 @@ export const SetupScreen = ({ webhookUrl, onChange, onStart }: Props) => (
       className="url-input"
       value={webhookUrl}
       onChange={(e) => onChange(e.target.value)}
-      placeholder="https://n8n.joskmo.ru/webhook/..."
+      placeholder="Ваш URL из n8n"
     />
     <button className="btn-primary" onClick={onStart}>
       Подключить чат
