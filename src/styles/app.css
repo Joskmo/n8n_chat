@@ -23,6 +23,7 @@ textarea {
   font-size: 48px;
   color: #1a1a2e;
   text-align: center;
+  line-height: 1; /* Здесь вы можете изменить отступ между строк */
 }
 
 /* ── Setup screen ── */
